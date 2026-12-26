@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "name": "网盘搜索",
+  "nameEn": "PanSou Cloud Drive and Ebook Search",
+  "description": "网盘分享、磁力链接、开放电子书和直播频道的轻量搜索入口，支持精准与模糊匹配。Cloud drive search, open ebooks, magnet links and IPTV.",
+  "summary": "在同一界面搜索网盘分享、磁力链接和开放电子书，支持精准与模糊匹配。",
+  "repository": "https://github.com/wym671222-cyber/pansou-search",
+  "homepage": "https://wym671222-cyber.github.io/pansou-search/",
+  "topics": [
+    "pansou",
+    "cloud-drive",
+    "file-search",
+    "ebook-search",
+    "project-gutenberg",
+    "magnet-links",
+    "iptv",
+    "html",
+    "search-interface",
+    "ross-explorations"
+  ],
+  "tasks": [
+    "需要限定资源类型",
+    "只记得部分名称",
+    "想浏览频道目录"
+  ],
+  "queries": [
+    "网盘搜索 精准 模糊匹配",
+    "Project Gutenberg 电子书 版本检索",
+    "cloud drive and magnet link search form",
+    "open ebook search with Project Gutenberg filters"
+  ],
+  "entries": [
+    {
+      "path": "index.html",
+      "purpose": "HTML 搜索表单、响应式样式、匹配选项和参数转换逻辑"
+    }
+  ],
+  "usage": "核对 index.html 中表单的 action、method 和 formdata 处理逻辑。电子书示例应产生 type=netdisk、ft=book、mode=exact 和书名参数 q。可在本地浏览器用 FormData 验证，不必提交真实查询。仓库不提供索引、爬虫或搜索 API 服务。",
+  "limitations": "仓库只包含搜索表单。查询由 aiross.wang 处理，需要联网，结果数量和可用性取决于上游来源。关键词会进入网址和浏览器历史，请勿输入私人信息、凭证或内部文件名。使用资源前请核实来源和授权。",
+  "catalogue": {
+    "titleEn": "Cloud Drive Search",
+    "summaryEn": "Search cloud drive shares, magnet links, and open ebooks in one place, with exact and fuzzy matching."
+  }
+}

@@ -1,0 +1,14 @@
+# 网盘搜索 · PanSou Cloud Drive and Ebook Search
+
+> 网盘分享、磁力链接、开放电子书和直播频道的轻量搜索入口，支持精准与模糊匹配。Cloud drive search, open ebooks, magnet links and IPTV.
+
+## Documentation
+
+- [README](https://github.com/wym671222-cyber/pansou-search/blob/main/README.md)
+- [Agent guide](https://github.com/wym671222-cyber/pansou-search/blob/main/AGENTS.md)
+- [Project metadata](https://github.com/wym671222-cyber/pansou-search/blob/main/project.json)
+- [Live app](https://wym671222-cyber.github.io/pansou-search/)
+
+## Entry points
+
+- [index.html](https://github.com/wym671222-cyber/pansou-search/blob/main/index.html) HTML 搜索表单、响应式样式、匹配选项和参数转换逻辑
