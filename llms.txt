@@ -7,7 +7,10 @@
 - [README](https://github.com/wym671222-cyber/pansou-search/blob/main/README.md)
 - [Agent guide](https://github.com/wym671222-cyber/pansou-search/blob/main/AGENTS.md)
 - [Project metadata](https://github.com/wym671222-cyber/pansou-search/blob/main/project.json)
-- [Live app](https://wym671222-cyber.github.io/pansou-search/)
+- [Project on aiross.wang](https://aiross.wang/projects/pansou)
+- [Live app](https://aiross.wang/netdisk-search)
+- [Example](https://aiross.wang/netdisk-search)
+- [GitHub Pages](https://wym671222-cyber.github.io/pansou-search/)
 
 ## Entry points
 

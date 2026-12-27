@@ -1,33 +1,39 @@
-[![网盘搜索 · PanSou Cloud Drive and Ebook Search](ross-guide/cover.svg)](https://wym671222-cyber.github.io/pansou-search/)
+# [![网盘搜索 · PanSou Cloud Drive and Ebook Search · 打开网盘搜索](ross-guide/cover.svg)](https://aiross.wang/netdisk-search)
 
-# 网盘搜索 · PanSou Cloud Drive and Ebook Search
+**[打开网盘搜索 ↗](https://aiross.wang/netdisk-search)** · [个人主页](https://aiross.wang/projects/pansou) · [GitHub 版](https://wym671222-cyber.github.io/pansou-search/)
 
-**[在线体验 ↗](https://wym671222-cyber.github.io/pansou-search/)**　·　[使用示例](#使用示例)　·　[Agent 指南](AGENTS.md)　·　[全部探索](https://wym671222-cyber.github.io/ross-explorations/)
+想找《爱丽丝梦游仙境》的英文原著，排在前面的却可能是简写本，甚至是剧本。用同一个书名搜一次，就能看到作者、版本和来源比结果排名更管用。
 
-同一部书可能有原著、简写版和戏剧改编版。先指定要找的资源类型，再用关键词和匹配方式缩小范围，最后在结果页对照标题、作者和来源。整个入口由一个 HTML 文件实现。
+个人主页可以直接筛选书籍。下图的 [GitHub 版](https://wym671222-cyber.github.io/pansou-search/) 多了「电子书」快捷入口，搜索结果同样在个人主页打开。
 
 [![网盘搜索界面全览](ross-guide/overview.png)](https://wym671222-cyber.github.io/pansou-search/)
 
-示例选中「电子书」和「精准」，输入 Alice in Wonderland。页面会在提交前提示关键词将出现在结果页网址中。
+这里选了「电子书」和「精准」。提交前留意搜索框下面的提示，关键词会写进结果页的网址。
 
-## 适合做什么
+## 从几个相似的 Alice 里找出英文原著
 
-| 如果你想 | 可以这样用 |
+1. 在个人主页打开「网盘搜索」，保留「网盘」标签，把「文件类型」设为「书籍」。
+2. 输入 `Alice in Wonderland`，选「精准」后搜索。也可以从图中的 GitHub 表单直接选择「电子书」。
+3. 先读完整书名。看到 `Retold`，往往是改写本。看到 `Dramatization`，则要留意它是否为戏剧改编。
+4. 找到 Lewis Carroll 的作品后，点「查看原书」，到 Project Gutenberg 核对标题、作者和版本。
+
+[![网盘搜索 · 从几个相似的 Alice 里找出英文原著](ross-guide/detail.png)](https://aiross.wang/netdisk-search)
+
+图中前两条标题都带有 Alice in Wonderland，后半行却分别写着简写和戏剧改编。再向下看，才是要找的 Alice’s Adventures in Wonderland。
+
+> 搜索人名或作品名时，先保留宽一点的关键词，再用来源和标题里的版本词筛选。译名有好几种时，这个办法也好用。
+
+## 还能怎样用
+
+| 想解决的问题 | 可以从这里开始 |
 | --- | --- |
 | 需要限定资源类型 | 可从网盘、磁力、电子书和直播频道四个入口开始搜索。 |
 | 只记得部分名称 | 可选自动、精准或模糊匹配，进入结果页后继续按来源和文件类型筛选。 |
 | 想浏览频道目录 | 选择直播频道时可以留空关键词，也可以直接点击「浏览直播频道」。 |
 
-## 使用示例
+### 昨天看到的书，今天为什么排在别处？
 
-1. 选择「电子书」，输入 Alice in Wonderland。
-2. 选择「精准」并点击「搜索」，浏览器将打开 aiross.wang 的结果页。
-3. 确认文件类型为「书籍」，对照 Project Gutenberg 条目中的作者和书名，区分原著、简写版及改编版。
-4. 需要核实版本时点击「查看原书」，回到来源页面确认详情。
-
-![网盘搜索操作示例](ross-guide/detail.png)
-
-原站结果页同时列出了简写版、戏剧改编和原著。示例中部分来源未返回，已显示的条目仍可按来源和标题核对。
+不同来源返回结果的时间和条数会变。找到合适的版本后，收藏「查看原书」指向的来源页，更方便再次核对。
 
 ## 使用范围
 
@@ -35,9 +41,11 @@
 
 ## 本地预览
 
-下载本仓库并在仓库根目录执行以下命令，用浏览器打开 [本地预览](http://127.0.0.1:8080/pansou-search/)。
+在 macOS 或 Linux 上准备 Git 和 Python 3，复制下面整段命令，即可预览仓库里的静态页面。启动后打开 [本地预览](http://127.0.0.1:8080/pansou-search/)，按 `Ctrl+C` 停止。
 
 ```sh
+git clone --depth 1 https://github.com/wym671222-cyber/pansou-search.git
+cd pansou-search
 site=$(mktemp -d)
 ln -s "$PWD/." "$site/pansou-search"
 python3 -m http.server 8080 --bind 127.0.0.1 --directory "$site"
@@ -49,7 +57,7 @@ python3 -m http.server 8080 --bind 127.0.0.1 --directory "$site"
 
 - [index.html](./index.html)　HTML 搜索表单、响应式样式、匹配选项和参数转换逻辑
 
-可检索的任务包括 「网盘搜索 精准 模糊匹配」、「Project Gutenberg 电子书 版本检索」。
+可检索的任务包括「网盘搜索 精准 模糊匹配」、「Project Gutenberg 电子书 版本检索」。
 
 cloud drive and magnet link search form · open ebook search with Project Gutenberg filters
 
@@ -58,3 +66,5 @@ cloud drive and magnet link search form · open ebook search with Project Gutenb
 ## 来源与许可
 
 AI战略小咨询（Ross Wang）提供搜索入口。示例书目来自 Project Gutenberg，原书信息与许可请以来源页为准。
+
+**[打开「网盘搜索」↗](https://aiross.wang/netdisk-search)**　·　[个人主页](https://aiross.wang/projects/pansou)　·　[全部探索](https://wym671222-cyber.github.io/ross-explorations/)

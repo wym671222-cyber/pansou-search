@@ -5,7 +5,11 @@
   "description": "网盘分享、磁力链接、开放电子书和直播频道的轻量搜索入口，支持精准与模糊匹配。Cloud drive search, open ebooks, magnet links and IPTV.",
   "summary": "在同一界面搜索网盘分享、磁力链接和开放电子书，支持精准与模糊匹配。",
   "repository": "https://github.com/wym671222-cyber/pansou-search",
-  "homepage": "https://wym671222-cyber.github.io/pansou-search/",
+  "homepage": "https://aiross.wang/netdisk-search",
+  "projectPage": "https://aiross.wang/projects/pansou",
+  "liveDemo": "https://aiross.wang/netdisk-search",
+  "example": "https://aiross.wang/netdisk-search",
+  "githubPages": "https://wym671222-cyber.github.io/pansou-search/",
   "topics": [
     "pansou",
     "cloud-drive",
